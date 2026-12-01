@@ -1,0 +1,122 @@
+[
+  {
+    "frame_id": "FRM-001",
+    "timestamp": "00:01",
+    "telemetry": {"lat": 17.4482, "lon": 78.3915, "altitude": 14.5, "zone": "Main Gate", "battery": 98},
+    "caption": "Person loitering near main gate standing beside the closed iron barrier"
+  },
+  {
+    "frame_id": "FRM-002",
+    "timestamp": "00:02",
+    "telemetry": {"lat": 17.4482, "lon": 78.3915, "altitude": 14.2, "zone": "Main Gate", "battery": 97},
+    "caption": "Person loitering near main gate looking over the fence"
+  },
+  {
+    "frame_id": "FRM-003",
+    "timestamp": "00:03",
+    "telemetry": {"lat": 17.4483, "lon": 78.3916, "altitude": 13.8, "zone": "Main Gate", "battery": 96},
+    "caption": "Person loitering at main gate pacing slowly near keypad"
+  },
+  {
+    "frame_id": "FRM-004",
+    "timestamp": "00:15",
+    "telemetry": {"lat": 17.4491, "lon": 78.3920, "altitude": 18.0, "zone": "Perimeter North", "battery": 93},
+    "caption": "Empty gravel pathway along north perimeter wall under floodlights"
+  },
+  {
+    "frame_id": "FRM-005",
+    "timestamp": "02:30",
+    "telemetry": {"lat": 17.4475, "lon": 78.3908, "altitude": 16.0, "zone": "Warehouse", "battery": 88},
+    "caption": "Closed warehouse loading bay with no movement detected"
+  },
+  {
+    "frame_id": "FRM-006",
+    "timestamp": "05:45",
+    "telemetry": {"lat": 17.4480, "lon": 78.3912, "altitude": 15.0, "zone": "Perimeter South", "battery": 84},
+    "caption": "Stray dog walking across south perimeter lawn at dawn"
+  },
+  {
+    "frame_id": "FRM-007",
+    "timestamp": "07:30",
+    "telemetry": {"lat": 17.4482, "lon": 78.3915, "altitude": 15.0, "zone": "Main Gate", "battery": 99},
+    "caption": "White delivery van stopped briefly at main gate for parcel drop"
+  },
+  {
+    "frame_id": "FRM-008",
+    "timestamp": "08:15",
+    "telemetry": {"lat": 17.4482, "lon": 78.3915, "altitude": 14.0, "zone": "Main Gate", "battery": 95},
+    "caption": "Blue Ford F150 pickup truck entering through main gate"
+  },
+  {
+    "frame_id": "FRM-009",
+    "timestamp": "09:10",
+    "telemetry": {"lat": 17.4478, "lon": 78.3910, "altitude": 12.5, "zone": "Garage", "battery": 91},
+    "caption": "Silver sedan parked neatly outside garage bay one"
+  },
+  {
+    "frame_id": "FRM-010",
+    "timestamp": "10:20",
+    "telemetry": {"lat": 17.4475, "lon": 78.3908, "altitude": 16.5, "zone": "Warehouse", "battery": 86},
+    "caption": "Maintenance worker in high-visibility vest inspecting warehouse door"
+  },
+  {
+    "frame_id": "FRM-011",
+    "timestamp": "11:05",
+    "telemetry": {"lat": 17.4491, "lon": 78.3920, "altitude": 20.0, "zone": "Perimeter North", "battery": 82},
+    "caption": "Clear view of north fence line with clear sky and no intruders"
+  },
+  {
+    "frame_id": "FRM-012",
+    "timestamp": "12:00",
+    "telemetry": {"lat": 17.4478, "lon": 78.3910, "altitude": 13.0, "zone": "Garage", "battery": 78},
+    "caption": "Blue Ford F150 spotted parked near garage driveway"
+  },
+  {
+    "frame_id": "FRM-013",
+    "timestamp": "13:15",
+    "telemetry": {"lat": 17.4482, "lon": 78.3915, "altitude": 15.0, "zone": "Main Gate", "battery": 73},
+    "caption": "Courier on bicycle leaving small cardboard package near gate intercom"
+  },
+  {
+    "frame_id": "FRM-014",
+    "timestamp": "14:40",
+    "telemetry": {"lat": 17.4480, "lon": 78.3912, "altitude": 17.0, "zone": "Perimeter South", "battery": 67},
+    "caption": "Gardener trimming hedges along south boundary wall"
+  },
+  {
+    "frame_id": "FRM-015",
+    "timestamp": "16:40",
+    "telemetry": {"lat": 17.4482, "lon": 78.3915, "altitude": 14.0, "zone": "Main Gate", "battery": 61},
+    "caption": "Blue Ford F150 entering through main gate again from east road"
+  },
+  {
+    "frame_id": "FRM-016",
+    "timestamp": "17:30",
+    "telemetry": {"lat": 17.4475, "lon": 78.3908, "altitude": 15.5, "zone": "Warehouse", "battery": 55},
+    "caption": "White delivery van reversing into warehouse loading dock"
+  },
+  {
+    "frame_id": "FRM-017",
+    "timestamp": "19:15",
+    "telemetry": {"lat": 17.4478, "lon": 78.3910, "altitude": 14.0, "zone": "Garage", "battery": 46},
+    "caption": "Garage doors shut securely with exterior motion lights active"
+  },
+  {
+    "frame_id": "FRM-018",
+    "timestamp": "21:15",
+    "telemetry": {"lat": 17.4485, "lon": 78.3918, "altitude": 10.0, "zone": "Docking Station", "battery": 18},
+    "caption": "Drone approaching docking station pad with low battery reserve"
+  },
+  {
+    "frame_id": "FRM-019",
+    "timestamp": "23:10",
+    "telemetry": {"lat": 17.4491, "lon": 78.3920, "altitude": 16.0, "zone": "Perimeter North", "battery": 95},
+    "caption": "Empty north perimeter walkway after recharge launch"
+  },
+  {
+    "frame_id": "FRM-020",
+    "timestamp": "23:45",
+    "telemetry": {"lat": 17.4475, "lon": 78.3908, "altitude": 15.0, "zone": "Warehouse", "battery": 91},
+    "caption": "Person standing near warehouse side door holding a flashlight"
+  }
+]
