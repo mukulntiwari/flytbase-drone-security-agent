@@ -174,11 +174,11 @@ python -m tests.benchmark_scale
 
 ### System architecture
 
-![System Architecture](docs/architecture.jpg)
+![System Architecture](docs/architecture.png)
 
 ### Data-flow chart
 
-![Data Flow Chart](docs/flowchart.jpg)
+![Data Flow Chart](docs/flowchart.png)
 
 ### Design rationale
 
